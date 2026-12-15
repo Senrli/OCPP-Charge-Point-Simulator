@@ -1,8 +1,9 @@
 import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react';
+import ocppWebSocketProxy from './vite-ocpp-proxy.mjs';
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), ocppWebSocketProxy()],
   build: { outDir: 'build' },
   test: {
     environment: 'jsdom',
